@@ -6,6 +6,7 @@
 * General variables. Example: $mainFontcolor, $backgroundColor, etc
 * Create different file to hold variables.
 * Seperate names with “-”. Example: article-title
+
 ### Method of working
 * Specifity: http://tinyurl.com/oq8r4vp
 * Bootstrap v3
