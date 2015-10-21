@@ -5,7 +5,7 @@
 * Keep the names of classes en id’s uniformly across all projects. 
 * General variables. Example: $mainFontcolor, $backgroundColor, etc
 * Create different file to hold variables.
-* Seperate names with “-”. Example: article-title
+* Seperate id en class names with “-”. Example: `article-title`
 
 ### Method of working
 * Specifity: http://tinyurl.com/oq8r4vp
@@ -18,9 +18,9 @@ Example:
 
 ```
 body{}   
-body .containter{}  
-body .container .article{}
-body .footer{}
+    body .container{}  
+        body .container .article{}
+    body .footer{}
 ```
 
 * Links styled to a block element and then adjusted using lineheight and padding.
