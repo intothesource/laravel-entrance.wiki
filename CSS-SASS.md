@@ -14,11 +14,11 @@
 * Indent CSS for readability
 Example:
 
-``` 
-    body{}   
-    body .containter{}  
-    body .container .article{}
-    body .footer{}
+```
+body{}   
+body .containter{}  
+body .container .article{}
+body .footer{}
 ```
 
 * Links styled to a block element and then adjusted using lineheight and padding.
