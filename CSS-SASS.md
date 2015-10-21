@@ -14,7 +14,7 @@
 * Indent CSS for readability
 Example:
  
-    `body{}
+    `body{} \n
     body .containter{}
     body .container .article{}
     body .footer{}`
