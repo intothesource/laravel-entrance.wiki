@@ -1,5 +1,6 @@
 ### Version
 * CSS 3.x / SASS: 3.4.x
+
 ### Naming
 * Keep the names of classes en id’s uniformly across all projects. 
 * General variables. Example: $mainFontcolor, $backgroundColor, etc
